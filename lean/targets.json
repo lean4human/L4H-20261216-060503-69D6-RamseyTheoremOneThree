@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-060503-69D6-RamseyTheoremOneThree",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "e7d3f80c51b9c7cd9843a9e2699d0118198021b1e98c66955ea37f2398a729c7",
+      "source": {
+        "revision": "d427770a6f80e4eab441bcc0b179b24630ae5cc5",
+        "path": "README.md",
+        "sha256": "1fbe4aab0dcbd63716c1bc349375ef7f699ae7ba47f34f1257ec38ddff131e10",
+        "authors": [
+          "Jiangdong Ai",
+          "Yongtang Shi",
+          "Raphael Yuster"
+        ],
+        "locator": "Section 1, Theorem 1.3",
+        "prior_credit": "Ai, Shi and Yuster state the result and give its context in the cited edition."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $H$ be a subdivision of a finite acyclic digraph in which each arc has at least one new internal vertex. Then every tournament of order $546|V(H)|$ contains a copy of $H$. Parallel arcs are allowed.",
+          "title": "A linear oriented Ramsey bound for subdivisions of acyclic digraphs",
+          "value": "The vertex count controls the Ramsey bound uniformly over the lengths and multiplicities of the arcs."
+        },
+        "zh": {
+          "statement": "设 $H$ 是有限无环有向图的细分图，每条弧至少增加一个新的内部顶点。则每个阶数为 $546|V(H)|$ 的锦标赛都包含 $H$ 的一个副本。允许平行弧。",
+          "title": "无环有向图的细分图的线性有向 Ramsey 上界",
+          "value": "该上界仅由顶点数控制，对各弧的长度和重数一致有效。"
+        }
+      }
+    }
+  }
 }
