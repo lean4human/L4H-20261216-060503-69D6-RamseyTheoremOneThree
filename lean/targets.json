@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "e7d3f80c51b9c7cd9843a9e2699d0118198021b1e98c66955ea37f2398a729c7",
-      "source": {
-        "revision": "d427770a6f80e4eab441bcc0b179b24630ae5cc5",
-        "path": "README.md",
-        "sha256": "1fbe4aab0dcbd63716c1bc349375ef7f699ae7ba47f34f1257ec38ddff131e10",
-        "authors": [
-          "Jiangdong Ai",
-          "Yongtang Shi",
-          "Raphael Yuster"
-        ],
-        "locator": "Section 1, Theorem 1.3",
-        "prior_credit": "Ai, Shi and Yuster state the result and give its context in the cited edition."
-      },
       "reading": {
         "en": {
           "statement": "Let $H$ be a subdivision of a finite acyclic digraph in which each arc has at least one new internal vertex. Then every tournament of order $546|V(H)|$ contains a copy of $H$. Parallel arcs are allowed.",
@@ -37,7 +23,45 @@
           "title": "无环有向图的细分图的线性有向 Ramsey 上界",
           "value": "该上界仅由顶点数控制，对各弧的长度和重数一致有效。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The finite indexing retains zero-size families when the source permits them. Explicit positivity and size hypotheses apply where required by the source.",
+        "correspondence": {
+          "conclusion": "Let $H$ be a subdivision of a finite acyclic digraph in which each arc has at least one new internal vertex. Then every tournament of order $546|V(H)|$ contains a copy of $H$. Parallel arcs are allowed.",
+          "correspondence": "The closed declaration at the cited Lean fragment binds each finite domain and then states the displayed conclusion. Original vertices and internal vertices occupy disjoint parts, and arc identifiers distinguish parallel copies.",
+          "definitions": "Original vertices and internal vertices occupy disjoint parts, and arc identifiers distinguish parallel copies.",
+          "hypotheses": "Graphs are finite. Arc indices are distinct even when their endpoints coincide. Embeddings into tournaments preserve oriented edges.",
+          "reviewer": "site-review-j7qd7Fb0bUX-ax4JrxadhbUYS8rra0u9UlB27j_oH9E",
+          "scope": "The fixed preprint gives the argument in Section 5.",
+          "source_statement": "Let $H$ be a subdivision of a finite acyclic digraph in which each arc has at least one new internal vertex. Then every tournament of order $546|V(H)|$ contains a copy of $H$. Parallel arcs are allowed."
+        },
+        "dependencies": "Lean finite index types and the pinned Mathlib components named in the file.",
+        "domains": "Graphs are finite. Arc indices are distinct even when their endpoints coincide. Embeddings into tournaments preserve oriented edges.",
+        "evidence": {
+          "audit_sha256": "ea634961a8aa51de5ef11429232d4be27ddf6c236445622180c4a987ef9ba440",
+          "owner_pull_request": 1,
+          "proposal_sha256": "1c510ead7dbec884cc967df1a97bc7b90f7fd8f832e4b10b14203af0d9b42005"
+        },
+        "nonvacuity": "The declaration ranges over the specified finite objects and any compatible data satisfying the numerical hypotheses.",
+        "preparer": "site-publication-d427770a6f80e4eab441bcc0b179b24630ae5cc5",
+        "reviewer": "site-review-j7qd7Fb0bUX-ax4JrxadhbUYS8rra0u9UlB27j_oH9E",
+        "source_sha256": "1fbe4aab0dcbd63716c1bc349375ef7f699ae7ba47f34f1257ec38ddff131e10",
+        "target_digest": "e7d3f80c51b9c7cd9843a9e2699d0118198021b1e98c66955ea37f2398a729c7"
+      },
+      "source": {
+        "authors": [
+          "Jiangdong Ai",
+          "Yongtang Shi",
+          "Raphael Yuster"
+        ],
+        "locator": "Section 1, Theorem 1.3",
+        "path": "README.md",
+        "prior_credit": "Ai, Shi and Yuster state the result and give its context in the cited edition.",
+        "revision": "d427770a6f80e4eab441bcc0b179b24630ae5cc5",
+        "sha256": "1fbe4aab0dcbd63716c1bc349375ef7f699ae7ba47f34f1257ec38ddff131e10"
+      },
+      "state": "ready",
+      "target_digest": "e7d3f80c51b9c7cd9843a9e2699d0118198021b1e98c66955ea37f2398a729c7"
     }
   }
 }
